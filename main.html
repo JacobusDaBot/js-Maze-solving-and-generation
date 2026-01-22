@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title></title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="main.css">
+
+</head>
+
+<body style="background-color: black;">
+
+    <div position="fixed">
+        <div class="holder">
+            <canvas id="mycanvas" width=606 height=606 style="width:606px ;height:606px ;border:1px solid rgb(0, 0, 0)"></canvas>
+            <div id="holder2">
+                <table>
+                    <tbody>
+                        <tr>
+                            <td>
+                    size of each block:
+
+                            </td>
+                            <td>
+                                <input type="number" id="numinput" style="width:60px"value=20>
+                                <button type="button" onclick="ConfirmChange()">Confirm</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <button type="button" onclick="PrimMazeGeneration()">
+                        Generate tree Maze using Prim
+                            </button>
+                            </td>
+                            <td>
+                                <button type="button" onclick="RandomMazeGeneration()">
+                                Generate random Maze 
+                            </button>
+                            </td>
+                            <td>
+                                
+                                <button type="button" onclick="allGeneration()">
+                                    different speed of generation
+                                </button>
+                                <a href="graph/main.html" target="_blank">Show</a>
+                            </td>
+
+                        </tr>
+                        <tr>
+                            <td colspan="1">
+                                <button type="button" onclick="NewStartEnd()">
+                            New Start And End Points
+                            </button>
+                            </td>
+                            <td>
+                                <input type="checkbox" id="Checkbx1" checked="true" onchange="ChangeView()">
+                                <label for="Checkbx1"> Show Progression</label>
+                            </td>
+
+                        </tr>
+                        <tr>
+                            <td>
+                                <button type="button" onclick="solvemazePrim()">
+                                solve maze Prim
+                            </button>
+                            </td>
+                            <td>
+                                <button type="button" onclick="SolveMazeInversePrim()">
+                                solve maze Prim But Wrong
+                            </button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <button type="button" onclick="solvemazeBredth()">
+                                solve maze Bredth first
+                            </button>
+                            </td>
+                            <td>
+                                <button type="button" onclick="solvemazeDepthImprove()">
+                                solve maze depth first
+                            </button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <button type="button" onclick="ShortestPath(true)">
+                                Show Shortest Path
+                            </button>
+                            </td>
+    	                    
+                        </tr>
+                        <tr>
+                            <td colspan="2">
+                                <p id="output">.</p>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+
+
+
+                <!--  <button type="button" onclick="ShowWalls()">
+                        Show Walls
+                    </button>
+                    <button type="button" onclick="ShowPaths()">
+                        Show Paths
+                    </button>-->
+
+
+
+
+
+
+
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+
+
+
+    </script>
+    <script src=" main.js " async defer></script>
+</body>
+
+</html>
